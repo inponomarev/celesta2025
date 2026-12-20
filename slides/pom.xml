@@ -15,7 +15,7 @@
     <properties>
         <asciidoctor.maven.plugin.version>3.2.0</asciidoctor.maven.plugin.version>
         <project.slides.directory>${project.build.directory}/generated-slides</project.slides.directory>
-        <asciidoctorj.version>3.0.1</asciidoctorj.version>
+        <asciidoctorj.version>3.1.0</asciidoctorj.version>
         <asciidoctorj.diagram.version>3.2.1</asciidoctorj.diagram.version>
         <asciidoctorj.diagram.plantuml.version>1.2026.2</asciidoctorj.diagram.plantuml.version>
         <jruby.version>9.4.16.1</jruby.version>
